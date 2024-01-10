@@ -6,9 +6,8 @@ ESP32 is a popular family of low-cost and connected SoCs. It is popular amongst 
 
 - The first ESP32 support on Zephyr RTOS was available in 2017 on Zephyr v1.9.0. Only a basic set of peripherals was supported (I2C, GPIO, UART), and applications could only run from SRAM.
 - Espressif started to contribute to the work in 2021. 
-- `hal_espressif` is based on the modified version of *ESP-IDF*
-- Currently, it is based on the version `4.4.3`
-- There is a work in progress to adopt IDF version `5.1` with emphasis on flexible 'hal_espressif` updates and the new SoC support
+- `hal_espressif` is based on the modified version of *ESP-IDF*, currently using version `4.4.3`
+- There is a work in progress to adopt IDF version `5.1` with emphasis on flexible `hal_espressif` updates and the new SoC support
 
 
 ## Current development status
