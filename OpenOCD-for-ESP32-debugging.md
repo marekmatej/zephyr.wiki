@@ -20,12 +20,12 @@ ZEPHYR_ESP32S3_GDB_BIN=$HOME/zephyr-sdk-0.16.1/xtensa-espressif_esp32s3_zephyr-e
 ZEPHYR_ESP32C3_GDB_BIN=$HOME/zephyr-sdk-0.16.1/riscv64-zephyr-elf/bin/riscv64-zephyr-elf-gdb
 ```
 
-## Supporting scripts
+# Supporting scripts
 
 The following simple scripts are used to attach and debug the ESP32xx targets.
 You can copy those bash functions as is into your `~/.bashrc` file.
 
-### ESP32
+## ESP32
 
 **NOTE:** we need the connect external debugger to our ESP32 target (if that is not included on development board, as on *esp_wrover_kit*)
 
@@ -47,7 +47,7 @@ layout next' -ex 'layout next' -ex 'focus src' -ex 'add-symbol-file esp-rom-elfs
 }
 ```
 
-### ESP32-S2
+## ESP32-S2
 
 **NOTE:** we need the connect external debugger to our ESP32-S2 target
 
@@ -63,7 +63,7 @@ function esp32s2_debug {
 }
 ```
 
-### ESP32-S3
+## ESP32-S3
 
 **NOTE:** The ESP32-S3 SoC has a built-in JTAG adapter which can be used if assembled on the board. We can use external tool as *ESP-Tool* as well.
 
@@ -84,7 +84,7 @@ function esp32s3_debug {
 }
 ```
 
-### ESP32-C3
+## ESP32-C3
 
 **NOTE:** The ESP32-C3 SoC has a built-in JTAG adapter which can be used if assembled on the board. We can use external tool as *ESP-Tool* as well.
 
